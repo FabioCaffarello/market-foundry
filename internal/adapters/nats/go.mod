@@ -4,7 +4,7 @@ go 1.25.7
 
 require (
 	github.com/fxamacker/cbor/v2 v2.9.2
-	github.com/nats-io/nats.go v1.52.0
+	github.com/nats-io/nats.go v1.53.1
 )
 
 require (
