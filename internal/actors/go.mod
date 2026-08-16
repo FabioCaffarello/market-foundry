@@ -4,7 +4,7 @@ go 1.25.7
 
 require (
 	github.com/anthdm/hollywood v1.0.5
-	github.com/nats-io/nats.go v1.52.0
+	github.com/nats-io/nats.go v1.53.1
 )
 
 require (
